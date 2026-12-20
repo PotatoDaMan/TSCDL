@@ -64,6 +64,12 @@
             "hz": 240
         },
         {
+            "user": "Michael",
+            "link": "linkplaceholder",
+            "percent": 100,
+            "hz": 240
+        },
+        {
             "user": "Preston",
             "link": "linkplaceholder",
             "percent": 71,
