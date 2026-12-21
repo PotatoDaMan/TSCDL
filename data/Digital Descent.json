@@ -9,5 +9,11 @@
     "password": "Free To Copy",
      "tags": ["Attrocious Tier"],
     "records": [
+        {
+            "user": "Ben",
+            "link": "linkplaceholder",
+            "percent": 100,
+            "hz": 144
+        }
     ]
 }
