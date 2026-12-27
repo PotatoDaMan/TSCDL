@@ -8,6 +8,11 @@
     "percentToQualify": "71",
     "password": "Free To Copy",
     "records": [
-       
+        {
+            "user": "Ben",
+            "link": "linkplaceholder",
+            "percent": 95,
+            "hz": 144
+        } 
     ]
 }
