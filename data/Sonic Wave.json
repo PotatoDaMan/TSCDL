@@ -7,7 +7,12 @@
     "verification": "https://youtu.be/PKA2VoKLpDo?is=HB0s-r5h3fKmiuT3",
     "percentToQualify": "65",
     "password": "Free To Copy",
-     "tags": [],
     "records": [
+        {
+            "user": "Ben",
+            "link": "linkplaceholder",
+            "percent": 95,
+            "hz": 144
+        }
     ]
 }
